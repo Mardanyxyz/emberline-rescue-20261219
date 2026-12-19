@@ -1,6 +1,8 @@
 # Emberline Rescue — Night Canyon Medevac
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-best--flight--game-ffb347)](https://make.fun/competitions/best-flight-game-20261219-1200)
+[![make.fun · best-flight-game-20261219-1200](https://make.fun/badge/best-flight-game-20261219-1200.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261219-1200/Mardanyxyz/emberline-rescue-20261219/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261219-1200/Mardanyxyz/emberline-rescue-20261219/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
 [![license](https://img.shields.io/badge/license-MIT-7ef0c9)](LICENSE)
 [![no build step](https://img.shields.io/badge/build-none%20(static%20files)-9fe8ff)](#play)
 
